@@ -19,16 +19,9 @@
 
 ## 参与贡献
 
-我们欢迎任何形式的贡献！如果你有兴趣：
+我们欢迎任何形式的贡献！
 
-- 报告Bug：在对应仓库提交 Issue
-- 完善代码：直接发起 Pull Request
-
-## 联系我们
-
-- 组织管理员：[@luoy-oss](https://github.com/luoy-oss)
-
-- 技术交流群：[676426335](http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=-Cb5MI7WXV1bmUyoJe_HzAGClBtUSrQ_&authKey=sIdI%2FJmAIssXlqO3WJiCtwXahGIY0xDE0mLx7KUEtz0A%2B5jdox6adEJIddHj0pi%2B&noverify=0&group_code=676426335)
+如果您有兴趣，可以通过邮箱联系组织管理员：luoy-oss@qq.com
 
 ---
 
